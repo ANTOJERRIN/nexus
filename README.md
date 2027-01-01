@@ -11,7 +11,7 @@
 ### Step 1 — Setup Server
 
 ```bash
-cd nexus-code/server
+cd server
 cp .env.example .env
 # Edit .env — add your ANTHROPIC_API_KEY if you want AI features
 npm install
@@ -22,7 +22,7 @@ npm run dev
 ### Step 2 — Setup Client (new terminal)
 
 ```bash
-cd nexus-code/client
+cd client
 cp .env.example .env
 npm install
 npm run dev

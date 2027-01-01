@@ -1,0 +1,16 @@
+name: Server tests and client build
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm --prefix server ci
+      - run: npm --prefix server test
+      - run: npm --prefix client ci
+      - run: npm --prefix client run build
